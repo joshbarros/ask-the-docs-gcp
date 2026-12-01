@@ -1,0 +1,5 @@
+project_id = "free-credits-461021"
+region     = "us-central1"
+
+openrouter_api_key = "sk-or-..."
+openrouter_model   = "deepseek/deepseek-chat"
